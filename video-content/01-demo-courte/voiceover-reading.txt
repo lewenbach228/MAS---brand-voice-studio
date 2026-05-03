@@ -1,0 +1,66 @@
+Un prompt seul / ne suffit pas.
+
+[pause]
+
+Le vrai sujet, / c'est de partir d'une source /
+et d'en faire un contenu publiable.
+
+[pause]
+
+C'est pour ca / que j'ai construit Brand Voice Studio.
+
+Ici, / je colle une source,
+je choisis LinkedIn,
+je choisis un angle,
+et je lance le run.
+
+[pause]
+
+Ensuite, / le systeme enchaine les etapes.
+
+Analyse de la source / extrait l'utile.
+
+Validation de la source / verifie que la base tient.
+
+Redaction / adapte le contenu au format.
+
+Revue qualite / juge si la sortie est publiable.
+
+[pause]
+
+Donc ici, / on ne voit pas juste une generation.
+
+On voit / un vrai workflow editorial.
+
+[pause]
+
+A la fin, / j'obtiens une sortie plus claire,
+plus nette,
+et plus credible.
+
+[pause]
+
+Et dans Historique, /
+je peux revoir le run,
+la validation,
+la note finale,
+et les apprentissages.
+
+[pause]
+
+L'objectif, / ce n'est pas de faire plus d'IA.
+
+C'est de faire un outil / plus utile
+qu'un simple bouton "generer".
+
+## Notes de lecture
+
+- `/` = micro-pause
+- `[pause]` = pause plus marquee
+- Baisse legerement le rythme sur :
+  - `transformer`
+  - `vraiment publiable`
+  - `vrai workflow editorial`
+  - `plus credible`
+- Ne force pas la voix.
+- Cherche un ton calme, sobre, net.

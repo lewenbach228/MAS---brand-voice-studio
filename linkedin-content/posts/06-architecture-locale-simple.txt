@@ -1,0 +1,37 @@
+J'ai volontairement garde une architecture locale et simple pour rendre la demo plus solide.
+
+Parce que dans les projets IA, on a vite tendance a en faire trop.
+
+Plus de cloud.
+Plus de services.
+Plus de complexite.
+
+J'ai pris le chemin inverse.
+
+Pour Brand Voice Studio, j'ai garde :
+
+- Node
+- React
+- SQLite
+- Gemini
+
+Pourquoi ?
+
+Parce que je voulais que le workflow reste lisible.
+
+Je voulais pouvoir remonter facilement de la sortie vers :
+
+source
+-> validation
+-> generation
+-> evaluation
+
+Je voulais des runs reproductibles.
+Un historique local.
+Une boucle d'apprentissage visible.
+
+Pas une usine a gaz qui masque tout derriere une tuyauterie impressionnante.
+
+Je pense qu'on sous-estime souvent la credibilite d'un systeme simple, comprehensible et bien cadre.
+
+#SystemArchitecture #BuildInPublic #ReactJS #NodeJS #SQLite

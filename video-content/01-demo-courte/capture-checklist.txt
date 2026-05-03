@@ -1,0 +1,45 @@
+Avant d'enregistrer :
+- cliquer sur Reset demo
+- garder 1 seul cycle de revision
+- fermer tout element parasite a l'ecran
+- verifier que le zoom navigateur est propre
+- utiliser la source texte recommandee
+- preparer une fenetre navigateur seule, sans notifications visibles
+- enregistrer en 1080p si possible, curseur visible, sans effet de zoom automatique
+
+Source recommandee
+Notre plateforme aide les equipes marketing a centraliser leurs operations. Les utilisateurs gagnent du temps, suivent leurs campagnes dans un seul espace et reduisent les erreurs de coordination.
+
+Parametres recommandes
+- type : post
+- plateforme : LinkedIn
+- angle : AIDA
+
+Deroule recommande
+- lancer l'enregistrement puis attendre 2 secondes avant le premier mouvement
+- ouvrir l'app et laisser un hero stable
+- aller dans la zone de run calmement
+- coller la source sans hesitation
+- choisir LinkedIn puis AIDA
+- cliquer sur lancer une seule fois
+- laisser tourner le workflow sans gestes parasites
+- lire la sortie finale a l'ecran avec un scroll minimal
+- ouvrir Historique et montrer les etapes
+- finir sur un ecran stable pendant 2 secondes avant de couper
+
+Captures a obtenir
+- hero application
+- configuration du run
+- collage de la source
+- clic sur lancer
+- workflow en progression
+- copy finale
+- Historique
+
+A eviter
+- mouvements de souris inutiles
+- scrolls trop rapides
+- texte source different a chaque prise
+- YouTube si le transcript n'est pas stable
+- changer d'onglet pendant la prise
+- corriger une hesitation en direct : mieux vaut refaire la prise

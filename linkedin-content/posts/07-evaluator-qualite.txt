@@ -1,0 +1,39 @@
+Le plus dur n'etait pas de generer du texte.
+
+Le plus dur, c'etait d'apprendre au systeme a reconnaitre un post seulement "correct".
+
+Parce qu'un texte correct peut etre tres trompeur.
+
+Il a la bonne longueur.
+Il a l'air propre.
+Il ressemble a un vrai post.
+
+Mais il peut encore :
+
+- lisser les idees
+- sous-exploiter la source
+- sonner generic
+- sur-vendre legerement
+
+Construire l'evaluator m'a force a poser une meilleure question :
+
+qu'est-ce qu'un bon post, au-dela d'un texte propre ?
+
+J'ai donc retenu des criteres simples :
+
+- exactitude
+- couverture de la source
+- respect du brief
+- clarte
+- ton
+- completude
+
+Ce n'est pas la partie la plus spectaculaire du produit.
+
+Mais c'est probablement la plus utile.
+
+Parce qu'a partir du moment ou le systeme peut expliquer pourquoi une sortie est moyenne...
+
+...on peut enfin commencer a l'ameliorer avec autre chose que de l'intuition.
+
+#Evaluation #AIQuality #ContentStrategy #LinkedInContent #MultiAgent

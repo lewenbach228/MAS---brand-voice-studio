@@ -1,0 +1,26 @@
+Avant d'enregistrer :
+- preparer une vue propre de l'application
+- avoir un run recent dans History
+- garder sous la main un plan du workflow
+- si possible preparer une prise face camera ou voix off separee
+
+Captures a obtenir
+- hero application
+- onglet Run
+- workflow agents
+- sortie finale
+- onglet History
+- moments de focus sur la validation et l'evaluation
+
+Elements a faire ressortir
+- source-first
+- passage de relais
+- quality review
+- learning loop
+- architecture simple
+- limites honnetes
+
+A eviter
+- rentrer dans trop de detail technique
+- multiplier les sources de demo
+- montrer une prise instable ou un run mediocre

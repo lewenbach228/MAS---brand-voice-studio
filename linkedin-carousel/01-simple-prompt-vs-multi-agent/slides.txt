@@ -1,0 +1,81 @@
+SLIDE 01
+Un simple prompt
+ne suffit pas.
+
+Voici pourquoi.
+
+SLIDE 02
+Un simple prompt peut generer un texte.
+
+Mais il ne sait pas vraiment :
+
+- quoi garder
+- quoi eliminer
+- quoi verifier
+
+SLIDE 03
+Resultat :
+
+tu obtiens souvent un post
+propre en surface...
+
+mais generique dans le fond.
+
+SLIDE 04
+Tout change
+quand tu commences par la source.
+
+Pas par la generation.
+
+SLIDE 05
+Source Analysis
+
+L'agent extrait :
+
+- les idees utiles
+- les claims
+- les signaux de preuve
+- les zones floues
+
+SLIDE 06
+Source Validation
+
+L'agent bloque :
+
+- les promesses trop fragiles
+- les extrapolations
+- les formulations trompeuses
+
+SLIDE 07
+Puis seulement,
+le writer reecrit.
+
+Et le Quality Review juge
+si la sortie est vraiment publiable.
+
+SLIDE 08
+Le vrai gain,
+ce n'est pas "plus d'IA".
+
+C'est un workflow
+plus structure,
+plus credible,
+plus utile.
+
+SLIDE 09
+Brand Voice Studio
+
+analyse
+valide
+reecrit
+evalue
+apprend
+
+SLIDE 10
+Les systemes multi-agents
+deviennent utiles
+
+quand ils transforment une source...
+
+pas quand ils se contentent
+de generer du texte.

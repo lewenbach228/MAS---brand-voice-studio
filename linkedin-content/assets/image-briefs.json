@@ -1,0 +1,82 @@
+[
+  {
+    "id": "01",
+    "postFile": "posts/01-lancement-projet.txt",
+    "title": "Pas juste de la generation IA",
+    "format": "Screenshot commente de l'application",
+    "imageDescription": "Visuel de fond montrant une interface editoriale moderne en trois zones: source, workflow, sortie. Aucun texte lisible dans l'image.",
+    "imagePrompt": "Create a clean 16:9 LinkedIn background visual inspired by a modern editorial SaaS interface. Show three distinct zones suggesting source input, multi-step workflow, and final content output. Use abstract UI blocks, cards, panels, connectors, and rhythm, but no readable text, no labels, no letters, no fake copy, no watermark. Serious B2B product aesthetic, neutral palette, subtle depth, high clarity, not futuristic, not purple-heavy."
+  },
+  {
+    "id": "02",
+    "postFile": "posts/02-source-vers-copy-publiable.txt",
+    "title": "De la source a la copy publiable",
+    "format": "Visuel split-screen",
+    "imageDescription": "A gauche, un bloc de texte brut. A droite, un post LinkedIn proprement structure. Une fleche centrale indique la transformation.",
+    "imagePrompt": "Create a 16:9 split-screen LinkedIn background visual. Left side should feel raw, messy, and draft-like with abstract content blocks and rough annotation marks. Right side should feel polished, structured, and publication-ready with cleaner aligned blocks. Add a central transformation cue such as a subtle arrow or flow transition. No readable text anywhere. Premium editorial B2B design, neutral palette, crisp composition."
+  },
+  {
+    "id": "03",
+    "postFile": "posts/03-avant-apres-multi-agent.txt",
+    "title": "Avant / apres",
+    "format": "Carte double avant / apres",
+    "imageDescription": "Deux cartes editoriales cote a cote. La premiere s'appelle Source. La seconde s'appelle LinkedIn output.",
+    "imagePrompt": "Create a 16:9 before-and-after editorial visual with two side-by-side cards. Left card should feel dense, flat, and unimproved. Right card should feel cleaner, lighter, and more compelling through spacing and composition only. No readable text, no labels, no UI gibberish. Strong editorial contrast, polished B2B product feel, neutral tones."
+  },
+  {
+    "id": "04",
+    "postFile": "posts/04-passage-relais-entre-agents.txt",
+    "title": "La clarte du relais change tout",
+    "format": "Schema horizontal du workflow",
+    "imageDescription": "Un diagramme de flux tres lisible avec cinq cartes : Source Analysis, Source Validation, Content Writer, Quality Review, Learning Loop.",
+    "imagePrompt": "Create a 16:9 horizontal workflow background visual with five connected cards or modules flowing left to right. Each module should be clearly distinct through shape, color, and spacing, but contain no readable text. The goal is to suggest a precise multi-step handoff system. Clean engineering-meets-editorial design, high contrast, neutral background, serious product style."
+  },
+  {
+    "id": "05",
+    "postFile": "posts/05-pourquoi-output-ne-suffit-pas.txt",
+    "title": "Presentable vs publiable",
+    "format": "Panneau de scoring",
+    "imageDescription": "Vue d'un tableau d'evaluation produit avec six criteres notes et un encart publishable vs presentable.",
+    "imagePrompt": "Create a 16:9 internal review dashboard background visual. Show a clean scoring panel with six rows, subtle indicators, and a clear distinction between average and validated output using color, spacing, and layout only. No readable words, no numbers that look like final labels, no gibberish text. Trustworthy B2B dashboard aesthetic, clean, restrained, highly legible."
+  },
+  {
+    "id": "06",
+    "postFile": "posts/06-architecture-locale-simple.txt",
+    "title": "Architecture simple, demo plus solide",
+    "format": "Schema d'architecture minimaliste",
+    "imageDescription": "Un diagramme simple montrant React en front, Node au centre, SQLite en stockage local et Gemini comme service externe.",
+    "imagePrompt": "Create a 16:9 minimalist architecture background visual with four clearly separated technical blocks connected in a simple flow. Suggest frontend, backend, local storage, and external model service through icon-like shapes and composition only, without readable text. Clean engineering style, neutral palette, lots of breathing room, not flashy, not overloaded."
+  },
+  {
+    "id": "07",
+    "postFile": "posts/07-evaluator-qualite.txt",
+    "title": "Ce que qualite veut vraiment dire",
+    "format": "Carte conceptuelle",
+    "imageDescription": "Visuel editorial centre sur Quality Review avec six branches : Accuracy, Coverage, Compliance, Clarity, Tone, Completeness.",
+    "imagePrompt": "Create a 16:9 conceptual quality map background visual with one central node and six balanced branches around it. Use circles, cards, connectors, and visual hierarchy only. No readable text, no labels, no fake diagram words. Structured, balanced, product-and-engineering feel, neutral palette, strong clarity."
+  },
+  {
+    "id": "08",
+    "postFile": "posts/08-limites-honnetes.txt",
+    "title": "Ce que le systeme fait / ne fait pas",
+    "format": "Visuel deux colonnes",
+    "imageDescription": "Deux colonnes claires. A gauche Ce que le systeme fait. A droite Ce qu'il ne fait pas.",
+    "imagePrompt": "Create a 16:9 two-column comparison background visual. Left side should feel capable, structured, and grounded. Right side should feel limited, blocked, or intentionally constrained. Communicate the contrast through icons, cards, separators, and composition only. No readable text. Mature B2B product style, restrained colors, clean layout."
+  },
+  {
+    "id": "09",
+    "postFile": "posts/09-securite-prompt-injection.txt",
+    "title": "La securite commence a l'entree",
+    "format": "Schema de filtrage de source",
+    "imageDescription": "Un flux allant de source externe vers couche de validation puis sortie finale.",
+    "imagePrompt": "Create a 16:9 input-security workflow background visual. Show information moving from a chaotic external source area through a visible filtering or validation layer into a clean output area. Use subtle warning icons or hazard markers, but no readable text anywhere. Serious product safety aesthetic, clean, controlled, non-futuristic."
+  },
+  {
+    "id": "10",
+    "postFile": "posts/10-bilan-projet.txt",
+    "title": "Analyser. Valider. Reecrire. Evaluer. Apprendre.",
+    "format": "Visuel recap",
+    "imageDescription": "Une composition simple avec cinq mots forts autour du nom du produit.",
+    "imagePrompt": "Create a 16:9 premium recap background visual centered on a core product hub with five surrounding action nodes. The composition should feel balanced, intentional, and editorial, like the summary of a serious multi-step product system. No readable text, no labels, no fake typography. Neutral palette, crisp shapes, high-end B2B presentation style."
+  }
+]

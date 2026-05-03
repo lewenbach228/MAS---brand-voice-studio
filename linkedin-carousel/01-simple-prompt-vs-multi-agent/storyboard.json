@@ -1,0 +1,62 @@
+[
+  {
+    "slide": 1,
+    "role": "hook",
+    "goal": "Poser une contradiction forte et donner envie de swiper.",
+    "visualDirection": "impact minimal, contraste fort, composition simple, fond clair editorial, accent vert sauge discret"
+  },
+  {
+    "slide": 2,
+    "role": "problem",
+    "goal": "Montrer la limite d'un simple prompt.",
+    "visualDirection": "structure simple, sensation d'insuffisance, schema incomplet, carte UI sobre"
+  },
+  {
+    "slide": 3,
+    "role": "consequence",
+    "goal": "Montrer pourquoi le resultat sonne generique.",
+    "visualDirection": "surface propre mais sterile, repetition visuelle, propre en apparence mais faible en substance"
+  },
+  {
+    "slide": 4,
+    "role": "reframe",
+    "goal": "Faire pivoter le lecteur vers une logique source-first.",
+    "visualDirection": "bascule visuelle, point de depart clair, la source devient le centre de gravite"
+  },
+  {
+    "slide": 5,
+    "role": "mechanism_1",
+    "goal": "Introduire Source Analysis comme premier avantage concret.",
+    "visualDirection": "extraction, tri, mise en ordre, highlights et cartes organisees"
+  },
+  {
+    "slide": 6,
+    "role": "mechanism_2",
+    "goal": "Montrer le role de Source Validation.",
+    "visualDirection": "filtre, garde-fou, reduction du risque, flux bloques versus flux valides"
+  },
+  {
+    "slide": 7,
+    "role": "mechanism_3",
+    "goal": "Montrer que l'ecriture arrive apres et qu'elle est evaluee.",
+    "visualDirection": "pipeline editorial, review finale, score ou verdict discret"
+  },
+  {
+    "slide": 8,
+    "role": "benefit",
+    "goal": "Transformer la logique technique en valeur percue.",
+    "visualDirection": "clarte, solidite, utilite, composition stable et rassurante"
+  },
+  {
+    "slide": 9,
+    "role": "brand_system",
+    "goal": "Associer le framework a Brand Voice Studio.",
+    "visualDirection": "recap produit, systeme organise, hub central avec cinq actions"
+  },
+  {
+    "slide": 10,
+    "role": "closing",
+    "goal": "Finir sur le message central du projet.",
+    "visualDirection": "conclusion forte, memoire visuelle, composition epuree et definitive"
+  }
+]

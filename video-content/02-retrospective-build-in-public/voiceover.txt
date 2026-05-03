@@ -1,0 +1,55 @@
+Au debut, j'etais en train de construire une demo IA tres classique.
+
+Tu sais, le schema qu'on voit partout :
+
+un prompt,
+un bouton,
+un resultat.
+
+Et puis je me suis rendu compte d'un truc.
+
+Ce n'etait pas le vrai probleme.
+
+Le vrai probleme, c'etait de prendre une source existante...
+
+...et de la transformer en contenu vraiment publiable.
+
+C'est a partir de la que le projet a change.
+
+J'ai arrete de penser "generation".
+
+Et j'ai commence a penser :
+
+analyse,
+validation,
+reecriture,
+evaluation,
+apprentissage.
+
+Autrement dit :
+un workflow, pas juste un output.
+
+C'est aussi pour ca que j'ai garde une architecture tres simple :
+Node, React, SQLite, Gemini.
+
+Je ne voulais pas cacher les limites du produit derriere une infra impressionnante.
+
+Je voulais que le passage de relais reste lisible.
+
+L'autre point qui a vraiment change ma facon de voir le projet, c'est la qualite.
+
+Parce qu'un texte peut avoir l'air propre...
+
+...et rester faible.
+
+Donc j'ai ajoute une vraie phase de Quality Review, puis une boucle d'apprentissage.
+
+Le systeme a aussi des limites claires.
+
+Ce n'est pas un fact-check web complet.
+Ce n'est pas un oracle.
+Et ce n'est pas un remplacement du jugement humain.
+
+Mais c'est deja, pour moi, une base beaucoup plus solide qu'un simple generateur de posts.
+
+Et c'est exactement dans cette direction que j'ai envie de continuer.

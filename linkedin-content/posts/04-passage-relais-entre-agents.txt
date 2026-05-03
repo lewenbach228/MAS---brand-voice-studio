@@ -1,0 +1,43 @@
+Ce qui rend un systeme multi-agent credible, ce n'est pas le nombre d'agents.
+
+C'est la clarte du relais entre eux.
+
+On peut mettre 8 agents dans une demo.
+
+Ca ne prouve absolument rien.
+
+La vraie question, c'est :
+
+- qui recoit quoi
+- dans quel format
+- avec quelles contraintes
+- et avec quel critere de sortie
+
+Dans Brand Voice Studio, j'ai volontairement garde une chaine tres simple :
+
+Source Analysis
+-> extrait les idees utiles
+
+Source Validation
+-> verifie que la matiere tient debout
+
+Content Writer
+-> produit une version adaptee a la plateforme
+
+Quality Review
+-> note la sortie
+
+Learning Loop
+-> garde la trace des faiblesses
+
+Si ce passage de relais est flou, tout le systeme devient une boite noire.
+
+Et une boite noire qui se trompe est tres difficile a corriger.
+
+C'est pour ca que j'ai prefere une architecture lisible a un empilement d'agents decoratifs.
+
+Moins de magie.
+Plus de responsabilite.
+Plus de clarte.
+
+#AgenticAI #WorkflowDesign #ContentOps #SystemDesign #MultiAgent

@@ -1,0 +1,19 @@
+Titre LinkedIn
+Ce que Brand Voice Studio m'a force a clarifier
+
+Post LinkedIn d'accompagnement
+Au depart, j'etais en train de construire une demo IA assez classique.
+
+Puis le projet m'a force a clarifier un point simple :
+
+le vrai sujet n'etait pas de generer du texte.
+
+Le vrai sujet, c'etait de transformer une source existante en contenu publiable.
+
+Dans cette video, je reviens sur ce que ca a change :
+- pourquoi j'ai separe analyse, validation, reecriture et evaluation
+- pourquoi j'ai garde une architecture locale et simple
+- pourquoi l'output seul ne suffit pas
+- et quelles sont les limites honnetes du systeme
+
+Pour moi, c'est la partie la plus interessante du build.

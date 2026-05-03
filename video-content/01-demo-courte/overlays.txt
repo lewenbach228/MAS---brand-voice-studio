@@ -1,0 +1,20 @@
+Overlay 01
+Un simple prompt ne suffit pas
+
+Overlay 02
+Le vrai sujet : transformer une source
+
+Overlay 03
+Pas juste generer
+
+Overlay 04
+Un vrai workflow editorial
+
+Overlay 05
+Une sortie plus credible
+
+Overlay 06
+Analyse -> validation -> reecriture -> evaluation
+
+Overlay 07
+Le systeme apprend de chaque run

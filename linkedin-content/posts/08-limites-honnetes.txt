@@ -1,0 +1,35 @@
+Mon systeme multi-agent fonctionne.
+
+Mais voici exactement ce qu'il ne fait pas.
+
+Il ne fait pas :
+
+- de fact-check web complet
+- de verite absolue via un score
+- de miracle a partir d'une mauvaise source
+- d'analyse magique si le transcript d'origine est faible
+
+Et c'est important de le dire.
+
+Parce qu'une demo devient plus credible quand elle assume clairement ses limites.
+
+En revanche, il fait quelque chose d'utile :
+
+il structure la transformation d'une source en contenu publiable avec :
+
+- des etapes visibles
+- une validation
+- une evaluation
+- une boucle d'apprentissage
+
+Autrement dit :
+
+ce n'est pas un oracle.
+Ce n'est pas un scraper magique.
+Ce n'est pas un remplacement du jugement humain.
+
+Mais c'est un cadre de travail beaucoup plus solide qu'un simple prompt unique.
+
+Et pour moi, c'est exactement la bonne base pour construire quelque chose de serieux.
+
+#BuildInPublic #ResponsibleAI #ContentOps #ProductDesign #MultiAgent

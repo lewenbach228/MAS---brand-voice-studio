@@ -1,0 +1,40 @@
+Ce projet m'a appris une chose simple :
+
+les systemes multi-agents deviennent interessants quand ils ne se contentent pas de generer.
+
+Ce qui m'interesse aujourd'hui, ce n'est pas de produire du texte plus vite.
+
+C'est de construire un systeme capable de :
+
+- analyser
+- valider
+- reecrire
+- evaluer
+- apprendre
+
+Autrement dit :
+
+un workflow editorial.
+
+Pas un bouton "generate".
+
+Ce projet m'a aussi force a simplifier.
+
+J'ai du abandonner plusieurs idees trop ambitieuses pour garder quelque chose de plus solide :
+
+- une architecture lisible
+- des roles clairs
+- un historique exploitable
+- une boucle d'amelioration visible
+
+Le principal apprentissage, c'est probablement celui-ci :
+
+la valeur n'est pas dans le nombre d'agents.
+
+La valeur est dans la coherence du systeme.
+
+Et dans sa capacite a rendre ses arbitrages visibles quand il transforme une source en contenu.
+
+C'est cette direction-la que j'ai envie de pousser maintenant.
+
+#BuildInPublic #AIProduct #ContentOps #BrandVoice #MultiAgent

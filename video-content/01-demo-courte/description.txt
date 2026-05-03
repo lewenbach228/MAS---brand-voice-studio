@@ -1,0 +1,26 @@
+Titre LinkedIn
+Demo de Brand Voice Studio : pourquoi un simple prompt ne suffit pas
+
+Post LinkedIn d'accompagnement
+La plupart des demos IA s'arretent a :
+
+prompt -> output
+
+Le probleme, c'est que le vrai travail editorial n'est pas la.
+
+Dans cette video, je montre Brand Voice Studio :
+
+un systeme multi-agent qui prend une source existante, la valide, la reecrit pour LinkedIn, evalue la sortie, puis apprend de chaque run.
+
+L'objectif n'est pas de "faire plus IA".
+
+L'objectif, c'est de rendre la transformation de contenu plus structuree, plus credible et plus utile.
+
+Dans la demo, on voit :
+- la source de depart
+- le passage de relais entre agents
+- la sortie finale
+- l'evaluation
+- la boucle d'apprentissage
+
+Si tu veux, je peux ensuite publier le breakdown technique complet du workflow.

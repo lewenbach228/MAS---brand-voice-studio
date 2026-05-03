@@ -1,0 +1,38 @@
+Une bonne sortie IA sans controle qualite, c'est souvent juste une illusion de fiabilite.
+
+Parce qu'un texte peut sembler convaincant...
+
+...tout en restant faible.
+
+Il peut etre :
+
+- trop vague
+- mal aligne avec la source
+- un peu trop agressif dans ses promesses
+- propre en surface, mediocre dans le fond
+
+C'est pour ca que je ne voulais pas m'arreter a l'output.
+
+Dans mon workflow, la sortie passe ensuite dans une vraie phase de review :
+
+- factual accuracy
+- source coverage
+- prompt compliance
+- clarity
+- tone match
+- completeness
+
+Le score n'est pas la verite absolue.
+
+Mais il force le systeme a expliciter ce qui ne va pas.
+
+Et surtout, il aide a distinguer deux choses qu'on confond trop souvent :
+
+- un texte presentable
+- un texte publiable
+
+Pour moi, la vraie valeur commence la.
+
+Au moment ou le systeme devient capable de critiquer sa propre sortie au lieu de juste l'afficher.
+
+#AIQuality #ContentReview #LinkedInContent #EditorialQuality #MultiAgent

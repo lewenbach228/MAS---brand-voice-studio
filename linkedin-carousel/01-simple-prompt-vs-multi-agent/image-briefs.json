@@ -1,0 +1,52 @@
+[
+  {
+    "slide": 1,
+    "title": "Simple prompt myth",
+    "imagePrompt": "Create a 4:5 LinkedIn carousel background visual with a bold minimalist composition. Show one central block or input element facing a large empty output space, suggesting insufficiency. No readable text, no letters, no labels. Strong contrast, premium editorial product aesthetic, neutral palette, high visual tension."
+  },
+  {
+    "slide": 2,
+    "title": "Prompt alone is limited",
+    "imagePrompt": "Create a 4:5 LinkedIn carousel background showing a single prompt-like input feeding directly into an output card, but with weak structure and missing intermediary steps. Use abstract cards and connectors only, no readable text. Serious B2B product design, restrained colors, clear composition."
+  },
+  {
+    "slide": 3,
+    "title": "Generic result",
+    "imagePrompt": "Create a 4:5 editorial background visual suggesting a polished but generic output. Show a clean card surface with repetitive blocks and low distinction, giving a sense of sameness. No readable text. Minimal, structured, premium, slightly sterile composition."
+  },
+  {
+    "slide": 4,
+    "title": "Source-first reframe",
+    "imagePrompt": "Create a 4:5 LinkedIn carousel background showing a clear pivot from generation-first to source-first. Use an abstract source block as the dominant origin point feeding into a cleaner structured system. No readable text, no labels. Confident editorial and product aesthetic."
+  },
+  {
+    "slide": 5,
+    "title": "Source Analysis",
+    "imagePrompt": "Create a 4:5 background visual about extraction and structuring. Show raw material being separated into clean organized content units through cards, highlights, and sorting cues. No readable text. Product and editorial workflow aesthetic, precise and clean."
+  },
+  {
+    "slide": 6,
+    "title": "Source Validation",
+    "imagePrompt": "Create a 4:5 background visual showing a filtering or validation layer. Raw inputs should pass through a visible gate or screening mechanism before moving forward. Use subtle warning symbols, blocked paths, and approved paths, but no readable text. Serious, controlled, B2B product style."
+  },
+  {
+    "slide": 7,
+    "title": "Writer and review",
+    "imagePrompt": "Create a 4:5 background visual showing a late-stage writing and review pipeline. Use a sequence of clean cards flowing into a final reviewed output area with subtle scoring or check cues. No readable text. Balanced product workflow design, neat and premium."
+  },
+  {
+    "slide": 8,
+    "title": "Real gain",
+    "imagePrompt": "Create a 4:5 premium LinkedIn background visual communicating clarity, trust, and usefulness. Use a structured composition of aligned blocks, subtle hierarchy, and stable geometry. No readable text. The image should feel more grounded and credible than flashy."
+  },
+  {
+    "slide": 9,
+    "title": "Brand system recap",
+    "imagePrompt": "Create a 4:5 recap background visual centered on one core product hub with five surrounding nodes in a balanced system layout. No readable text, no labels. Product strategy and editorial workflow mood, neutral tones, elegant spacing."
+  },
+  {
+    "slide": 10,
+    "title": "Closing statement",
+    "imagePrompt": "Create a 4:5 closing slide background visual with a strong central composition and a sense of conclusion. Use a stable core, subtle directional flow, and premium negative space. No readable text. Serious, memorable, non-generic B2B editorial style."
+  }
+]

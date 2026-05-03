@@ -1,0 +1,23 @@
+Overlay 01
+Ce projet a change de nature
+
+Overlay 02
+Le vrai sujet n'etait pas la generation
+
+Overlay 03
+Transformer une source
+
+Overlay 04
+Source-first, pas prompt-first
+
+Overlay 05
+L'output seul ne suffit pas
+
+Overlay 06
+Validation avant seduction
+
+Overlay 07
+Des limites claires
+
+Overlay 08
+Une base plus solide qu'un simple generateur

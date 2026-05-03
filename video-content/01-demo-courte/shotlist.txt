@@ -1,0 +1,59 @@
+PLAN 01
+Type : hero application
+Duree : 7s
+Action : ouverture sur l'application, ecran stable
+Cadre : interface complete
+
+PLAN 02
+Type : onglet Run
+Duree : 10s
+Action : focus sur la zone de configuration
+Montrer : type de source, plateforme, angle
+
+PLAN 03
+Type : collage source
+Duree : 10s
+Action : coller le texte source recommande
+Montrer : champ source rempli proprement
+
+PLAN 04
+Type : selection
+Duree : 8s
+Action : choisir LinkedIn puis AIDA
+Montrer : interface claire, pas de gestes trop rapides
+
+PLAN 05
+Type : lancement
+Duree : 4s
+Action : cliquer sur lancer
+Montrer : demarrage du workflow
+
+PLAN 06
+Type : workflow agents
+Duree : 30s
+Action : suivre la progression des etapes sans scroll brusque
+Montrer : Analyse de la source, Validation de la source, Redaction, Revue qualite, Boucle d'apprentissage
+
+PLAN 07
+Type : sortie finale
+Duree : 14s
+Action : focus sur la copy finale
+Montrer : structure du post, respiration, rendu final
+
+PLAN 08
+Type : Historique
+Duree : 12s
+Action : ouvrir l'onglet Historique
+Montrer : analyse, validation, evaluation, apprentissage
+
+PLAN 09
+Type : retour general
+Duree : 4s
+Action : retour a une vue propre de l'app ou de la sortie
+Montrer : stabilite et coherence du systeme
+
+Repere de rythme
+- total vise : 1 min 39 s
+- garder 1 a 2 secondes d'immobilite au debut et a la fin de chaque plan important
+- pendant le workflow agents, laisser vivre l'ecran et ne pas surpiloter la souris
+- pendant la sortie finale, ne pas scroller trop loin : montrer surtout le hook, la structure et la lisibilite

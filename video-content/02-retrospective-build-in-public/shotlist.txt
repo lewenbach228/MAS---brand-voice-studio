@@ -1,0 +1,46 @@
+PLAN 01
+Type : intro face camera ou ecran sobre
+Duree : 5s
+Action : poser le constat principal
+
+PLAN 02
+Type : interface hero
+Duree : 6s
+Action : montrer l'app dans son ensemble
+
+PLAN 03
+Type : ancienne logique
+Duree : 6s
+Action : insister sur le schema simple prompt -> output
+Astuce : peut etre monte avec zoom sur la zone source et la sortie
+
+PLAN 04
+Type : bascule conceptuelle
+Duree : 8s
+Action : revenir sur la source comme point de depart
+
+PLAN 05
+Type : workflow agents
+Duree : 12s
+Action : montrer les etapes du systeme
+
+PLAN 06
+Type : architecture
+Duree : 8s
+Action : afficher rapidement la structure du projet ou l'interface
+Montrer : local, simple, lisible
+
+PLAN 07
+Type : quality review
+Duree : 10s
+Action : montrer l'evaluation ou l'historique
+
+PLAN 08
+Type : limites honnetes
+Duree : 10s
+Action : rester sur l'interface ou un ecran simple pendant la voix off
+
+PLAN 09
+Type : conclusion
+Duree : 8s
+Action : retour a la vue generale du produit

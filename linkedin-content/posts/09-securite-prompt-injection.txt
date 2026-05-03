@@ -1,0 +1,28 @@
+Des qu'on laisse entrer une source externe, la securite du systeme change completement.
+
+On parle souvent des systemes IA comme s'ils travaillaient dans un environnement propre.
+
+Mais une source externe peut contenir :
+
+- des instructions cachees
+- des promesses fragiles
+- des formulations manipulatrices
+- du bruit presente comme du signal
+
+Si le systeme reecrit tout sans filtre, il peut amplifier le probleme au lieu de le corriger.
+
+C'est pour ca que j'ai separe l'analyse de la validation.
+
+Avant de produire la copy, il faut deja se demander :
+
+- est-ce que la matiere est exploitable ?
+- est-ce que certains claims sont fragiles ?
+- est-ce qu'on est en train de reprendre une logique trompeuse ?
+
+Je ne pretends pas avoir regle tout le sujet.
+
+Mais je pense qu'un vrai workflow editorial assiste par IA doit traiter la source comme une surface de risque.
+
+Pas seulement comme un bloc de texte a reformuler.
+
+#AISafety #PromptInjection #ContentSecurity #WorkflowDesign #MultiAgent
